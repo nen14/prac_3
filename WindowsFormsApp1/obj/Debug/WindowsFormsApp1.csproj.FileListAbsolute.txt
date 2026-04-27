@@ -1,0 +1,6 @@
+D:\Users\1213-11\Documents\2-ИСПд\Щур\Разработка кода информационных систем\PR_3\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+D:\Users\1213-11\Documents\2-ИСПд\Щур\Разработка кода информационных систем\PR_3\WindowsFormsApp1\obj\Debug\PR_18._1.AboutProgramm.resources
+D:\Users\1213-11\Documents\2-ИСПд\Щур\Разработка кода информационных систем\PR_3\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+D:\Users\1213-11\Documents\2-ИСПд\Щур\Разработка кода информационных систем\PR_3\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+D:\Users\1213-11\Documents\2-ИСПд\Щур\Разработка кода информационных систем\PR_3\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+D:\Users\1213-11\Documents\2-ИСПд\Щур\Разработка кода информационных систем\PR_3\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
